@@ -70,7 +70,7 @@
     border-left: 5px solid var(--accent);
     border-radius: 12px;
     padding: 32px 34px;
-    margin-bottom: 24px;
+    margin-bottom: 20px;
   }
   .badge-row {
     display: flex;
@@ -90,9 +90,34 @@
     padding: 4px 12px;
     border-radius: 999px;
   }
+  .streak-pill {
+    background: rgba(255, 255, 255, 0.05);
+    color: #e6edf3;
+    border: 1px solid var(--border);
+    font-weight: 700;
+    font-size: 0.78rem;
+    padding: 4px 12px;
+    border-radius: 999px;
+  }
   .date-tag { color: var(--muted); font-size: 0.85rem; font-weight: 600; }
   h1 { font-size: 1.8rem; line-height: 1.25; font-weight: 800; margin-bottom: 12px; }
   .subtitle { color: #c9d1d9; font-size: 1.02rem; font-weight: 500; }
+  .streak-strip {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .streak-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 10px;
+    padding: 15px 18px;
+  }
+  .streak-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 4px; }
+  .streak-val { font-size: 1.22rem; font-weight: 800; }
+  .streak-sub { font-size: 0.82rem; color: #c9d1d9; margin-top: 3px; }
   .kpi-strip {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
@@ -233,17 +258,36 @@
 
   <div class="status-banner">
     <span class="status-pill">WEEKEND MARKET CLOSED</span>
-    <span>Weekend Mode (Saturday &bull; Sat Dec 12, 2026 01:42 PM ET): Regular equity sessions are closed. Displaying most recent settled daily close.</span>
+    <span>Weekend Mode (Saturday &bull; Sat Dec 12, 2026 01:55 PM ET): Regular equity sessions are closed. Displaying most recent settled daily close.</span>
   </div>
 
   <header class="report-header">
     <div class="badge-row">
       <span class="regime-badge">Red Regime Confirmed &bull; Score 3.1 / 10</span>
-      <span class="date-tag">Session Close: 12/11/26 &bull; Auto-Fetched Live Market Data</span>
+      <span class="streak-pill">Streak: 2d Red &bull; Cycle: 41d Non-Green</span>
+      <span class="date-tag">Session Close: 12/11/26</span>
     </div>
     <h1>Red Regime Confirmed: SPX Settles at 7,066.17 (+19.60 pts / +0.28%) as VIXM/VIXY Holds 1.396 vs. 1.406</h1>
     <p class="subtitle">Spot VIX moved -2.98 pts to 23.25, front-end skew (VIX9D/VIX) stands at 1.00, and VIX/VIX3 term structure closed at 0.96 against a 21-day realized volatility of 27.1.</p>
   </header>
+
+  <section class="streak-strip">
+    <div class="streak-card">
+      <div class="streak-label">Current Consecutive Regime Streak</div>
+      <div class="streak-val" style="color: var(--accent);">2 Consecutive Red Sessions</div>
+      <div class="streak-sub">Unbroken Red streak starting on 12/10/26.</div>
+    </div>
+    <div class="streak-card">
+      <div class="streak-label">Broader Volatility Regime Cycle</div>
+      <div class="streak-val c-red">41 Red/Orange Sessions</div>
+      <div class="streak-sub">Active since 10/14/26 (SPX -8.46%, 1 isolated Green flash)</div>
+    </div>
+    <div class="streak-card">
+      <div class="streak-label">Bull Reset Confirmation Rule (3+ Green Days)</div>
+      <div class="streak-val c-orange">Unconfirmed (0 / 3 Green Days)</div>
+      <div class="streak-sub">Requires 3 consecutive Green closes to clear a multi-week defensive regime.</div>
+    </div>
+  </section>
 
   <section class="kpi-strip">
     <div class="kpi-card">
@@ -338,7 +382,7 @@
   </div>
 
   <div class="bottom-line">
-    <strong>Bottom Line:</strong> As of the <strong>12/11/26</strong> close, the 4-pillar model reads <strong>Red Regime Confirmed (3.1 / 10)</strong> with SPX at <strong>7,066.17</strong>, VIXM/VIXY at <strong>1.357</strong> (8d EMA 1.396 vs. 21d EMA 1.406), and spot VIX at <strong>23.25</strong>.
+    <strong>Bottom Line:</strong> As of the <strong>12/11/26</strong> close, the 4-pillar model reads <strong>Red Regime Confirmed (3.1 / 10)</strong>—marking <strong>2 consecutive Red sessions</strong> and <strong>41 Red/Orange sessions</strong> since 10/14/26. SPX closed at <strong>7,066.17</strong>, VIXM/VIXY at <strong>1.357</strong> (8d EMA 1.396 vs. 21d EMA 1.406), and spot VIX at <strong>23.25</strong>.
   </div>
 
 </div>

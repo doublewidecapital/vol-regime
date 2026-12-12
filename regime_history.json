@@ -1,5 +1,1705 @@
 [
   {
+    "iso_date": "2026-01-14",
+    "date": "01/14/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 6926.6,
+    "vix": 16.75,
+    "ratio": 1.152
+  },
+  {
+    "iso_date": "2026-01-15",
+    "date": "01/15/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 6944.47,
+    "vix": 15.84,
+    "ratio": 1.175
+  },
+  {
+    "iso_date": "2026-01-16",
+    "date": "01/16/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 6940.01,
+    "vix": 15.86,
+    "ratio": 1.169
+  },
+  {
+    "iso_date": "2026-01-20",
+    "date": "01/20/26",
+    "score": 4.1,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6796.86,
+    "vix": 20.09,
+    "ratio": 1.072
+  },
+  {
+    "iso_date": "2026-01-21",
+    "date": "01/21/26",
+    "score": 4.9,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6875.62,
+    "vix": 16.9,
+    "ratio": 1.158
+  },
+  {
+    "iso_date": "2026-01-22",
+    "date": "01/22/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 6913.35,
+    "vix": 15.64,
+    "ratio": 1.175
+  },
+  {
+    "iso_date": "2026-01-23",
+    "date": "01/23/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 6915.61,
+    "vix": 16.09,
+    "ratio": 1.166
+  },
+  {
+    "iso_date": "2026-01-26",
+    "date": "01/26/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 6950.23,
+    "vix": 16.15,
+    "ratio": 1.171
+  },
+  {
+    "iso_date": "2026-01-27",
+    "date": "01/27/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 6978.6,
+    "vix": 16.35,
+    "ratio": 1.16
+  },
+  {
+    "iso_date": "2026-01-28",
+    "date": "01/28/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 6978.03,
+    "vix": 16.35,
+    "ratio": 1.161
+  },
+  {
+    "iso_date": "2026-01-29",
+    "date": "01/29/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 6969.01,
+    "vix": 16.88,
+    "ratio": 1.165
+  },
+  {
+    "iso_date": "2026-01-30",
+    "date": "01/30/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 6939.03,
+    "vix": 17.44,
+    "ratio": 1.147
+  },
+  {
+    "iso_date": "2026-02-02",
+    "date": "02/02/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 6976.44,
+    "vix": 16.34,
+    "ratio": 1.195
+  },
+  {
+    "iso_date": "2026-02-03",
+    "date": "02/03/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 6917.81,
+    "vix": 18.0,
+    "ratio": 1.158
+  },
+  {
+    "iso_date": "2026-02-04",
+    "date": "02/04/26",
+    "score": 6.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 6882.72,
+    "vix": 18.64,
+    "ratio": 1.151
+  },
+  {
+    "iso_date": "2026-02-05",
+    "date": "02/05/26",
+    "score": 3.1,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6798.4,
+    "vix": 21.77,
+    "ratio": 1.101
+  },
+  {
+    "iso_date": "2026-02-06",
+    "date": "02/06/26",
+    "score": 5.3,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 6932.3,
+    "vix": 20.37,
+    "ratio": 1.139
+  },
+  {
+    "iso_date": "2026-02-09",
+    "date": "02/09/26",
+    "score": 7.0,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 6964.82,
+    "vix": 17.36,
+    "ratio": 1.171
+  },
+  {
+    "iso_date": "2026-02-10",
+    "date": "02/10/26",
+    "score": 7.0,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 6941.81,
+    "vix": 17.79,
+    "ratio": 1.16
+  },
+  {
+    "iso_date": "2026-02-11",
+    "date": "02/11/26",
+    "score": 8.0,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 6941.47,
+    "vix": 17.65,
+    "ratio": 1.166
+  },
+  {
+    "iso_date": "2026-02-12",
+    "date": "02/12/26",
+    "score": 4.1,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6832.76,
+    "vix": 20.82,
+    "ratio": 1.109
+  },
+  {
+    "iso_date": "2026-02-13",
+    "date": "02/13/26",
+    "score": 4.1,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6836.17,
+    "vix": 20.6,
+    "ratio": 1.098
+  },
+  {
+    "iso_date": "2026-02-17",
+    "date": "02/17/26",
+    "score": 3.1,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6843.22,
+    "vix": 20.29,
+    "ratio": 1.123
+  },
+  {
+    "iso_date": "2026-02-18",
+    "date": "02/18/26",
+    "score": 5.7,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 6881.31,
+    "vix": 19.62,
+    "ratio": 1.128
+  },
+  {
+    "iso_date": "2026-02-19",
+    "date": "02/19/26",
+    "score": 4.1,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6861.89,
+    "vix": 20.23,
+    "ratio": 1.11
+  },
+  {
+    "iso_date": "2026-02-20",
+    "date": "02/20/26",
+    "score": 7.0,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 6909.51,
+    "vix": 19.09,
+    "ratio": 1.129
+  },
+  {
+    "iso_date": "2026-02-23",
+    "date": "02/23/26",
+    "score": 3.1,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6837.75,
+    "vix": 21.01,
+    "ratio": 1.099
+  },
+  {
+    "iso_date": "2026-02-24",
+    "date": "02/24/26",
+    "score": 5.7,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 6890.07,
+    "vix": 19.55,
+    "ratio": 1.128
+  },
+  {
+    "iso_date": "2026-02-25",
+    "date": "02/25/26",
+    "score": 7.0,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 6946.13,
+    "vix": 17.93,
+    "ratio": 1.164
+  },
+  {
+    "iso_date": "2026-02-26",
+    "date": "02/26/26",
+    "score": 7.0,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 6908.86,
+    "vix": 18.63,
+    "ratio": 1.163
+  },
+  {
+    "iso_date": "2026-02-27",
+    "date": "02/27/26",
+    "score": 4.9,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6878.88,
+    "vix": 19.86,
+    "ratio": 1.126
+  },
+  {
+    "iso_date": "2026-03-02",
+    "date": "03/02/26",
+    "score": 4.1,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6881.62,
+    "vix": 21.44,
+    "ratio": 1.12
+  },
+  {
+    "iso_date": "2026-03-03",
+    "date": "03/03/26",
+    "score": 1.6,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6816.63,
+    "vix": 23.57,
+    "ratio": 1.076
+  },
+  {
+    "iso_date": "2026-03-04",
+    "date": "03/04/26",
+    "score": 4.1,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6869.5,
+    "vix": 21.15,
+    "ratio": 1.102
+  },
+  {
+    "iso_date": "2026-03-05",
+    "date": "03/05/26",
+    "score": 3.2,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6830.71,
+    "vix": 23.75,
+    "ratio": 1.056
+  },
+  {
+    "iso_date": "2026-03-06",
+    "date": "03/06/26",
+    "score": 1.6,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6740.02,
+    "vix": 29.49,
+    "ratio": 0.965
+  },
+  {
+    "iso_date": "2026-03-09",
+    "date": "03/09/26",
+    "score": 1.6,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6795.99,
+    "vix": 25.5,
+    "ratio": 1.048
+  },
+  {
+    "iso_date": "2026-03-10",
+    "date": "03/10/26",
+    "score": 3.1,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6781.48,
+    "vix": 24.93,
+    "ratio": 1.018
+  },
+  {
+    "iso_date": "2026-03-11",
+    "date": "03/11/26",
+    "score": 3.1,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6775.8,
+    "vix": 24.23,
+    "ratio": 1.05
+  },
+  {
+    "iso_date": "2026-03-12",
+    "date": "03/12/26",
+    "score": 1.6,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6672.62,
+    "vix": 27.29,
+    "ratio": 1.007
+  },
+  {
+    "iso_date": "2026-03-13",
+    "date": "03/13/26",
+    "score": 1.6,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6632.19,
+    "vix": 27.19,
+    "ratio": 0.999
+  },
+  {
+    "iso_date": "2026-03-16",
+    "date": "03/16/26",
+    "score": 2.5,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6699.38,
+    "vix": 23.51,
+    "ratio": 1.049
+  },
+  {
+    "iso_date": "2026-03-17",
+    "date": "03/17/26",
+    "score": 3.1,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6716.09,
+    "vix": 22.37,
+    "ratio": 1.062
+  },
+  {
+    "iso_date": "2026-03-18",
+    "date": "03/18/26",
+    "score": 2.5,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6624.7,
+    "vix": 25.09,
+    "ratio": 1.009
+  },
+  {
+    "iso_date": "2026-03-19",
+    "date": "03/19/26",
+    "score": 3.1,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6606.49,
+    "vix": 24.06,
+    "ratio": 1.031
+  },
+  {
+    "iso_date": "2026-03-20",
+    "date": "03/20/26",
+    "score": 3.1,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6506.48,
+    "vix": 26.78,
+    "ratio": 0.985
+  },
+  {
+    "iso_date": "2026-03-23",
+    "date": "03/23/26",
+    "score": 1.6,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6581.0,
+    "vix": 26.15,
+    "ratio": 1.003
+  },
+  {
+    "iso_date": "2026-03-24",
+    "date": "03/24/26",
+    "score": 1.6,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6556.37,
+    "vix": 26.95,
+    "ratio": 0.992
+  },
+  {
+    "iso_date": "2026-03-25",
+    "date": "03/25/26",
+    "score": 3.1,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6591.9,
+    "vix": 25.33,
+    "ratio": 1.007
+  },
+  {
+    "iso_date": "2026-03-26",
+    "date": "03/26/26",
+    "score": 3.2,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6477.16,
+    "vix": 27.44,
+    "ratio": 0.964
+  },
+  {
+    "iso_date": "2026-03-27",
+    "date": "03/27/26",
+    "score": 3.2,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6368.85,
+    "vix": 31.05,
+    "ratio": 0.923
+  },
+  {
+    "iso_date": "2026-03-30",
+    "date": "03/30/26",
+    "score": 2.2,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 6343.72,
+    "vix": 30.61,
+    "ratio": 0.931
+  },
+  {
+    "iso_date": "2026-03-31",
+    "date": "03/31/26",
+    "score": 4.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 6528.52,
+    "vix": 25.25,
+    "ratio": 0.999
+  },
+  {
+    "iso_date": "2026-04-01",
+    "date": "04/01/26",
+    "score": 4.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 6575.32,
+    "vix": 24.54,
+    "ratio": 1.004
+  },
+  {
+    "iso_date": "2026-04-02",
+    "date": "04/02/26",
+    "score": 4.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 6582.69,
+    "vix": 23.87,
+    "ratio": 0.998
+  },
+  {
+    "iso_date": "2026-04-06",
+    "date": "04/06/26",
+    "score": 6.2,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 6611.83,
+    "vix": 24.17,
+    "ratio": 1.019
+  },
+  {
+    "iso_date": "2026-04-07",
+    "date": "04/07/26",
+    "score": 3.7,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 6616.85,
+    "vix": 25.78,
+    "ratio": 0.992
+  },
+  {
+    "iso_date": "2026-04-08",
+    "date": "04/08/26",
+    "score": 6.2,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 6782.81,
+    "vix": 21.04,
+    "ratio": 1.055
+  },
+  {
+    "iso_date": "2026-04-09",
+    "date": "04/09/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 6824.66,
+    "vix": 19.49,
+    "ratio": 1.087
+  },
+  {
+    "iso_date": "2026-04-10",
+    "date": "04/10/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 6816.89,
+    "vix": 19.23,
+    "ratio": 1.08
+  },
+  {
+    "iso_date": "2026-04-13",
+    "date": "04/13/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 6886.24,
+    "vix": 19.12,
+    "ratio": 1.102
+  },
+  {
+    "iso_date": "2026-04-14",
+    "date": "04/14/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 6967.38,
+    "vix": 18.36,
+    "ratio": 1.121
+  },
+  {
+    "iso_date": "2026-04-15",
+    "date": "04/15/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7022.95,
+    "vix": 18.17,
+    "ratio": 1.113
+  },
+  {
+    "iso_date": "2026-04-16",
+    "date": "04/16/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7041.28,
+    "vix": 17.94,
+    "ratio": 1.112
+  },
+  {
+    "iso_date": "2026-04-17",
+    "date": "04/17/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7126.06,
+    "vix": 17.48,
+    "ratio": 1.123
+  },
+  {
+    "iso_date": "2026-04-20",
+    "date": "04/20/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7109.14,
+    "vix": 18.87,
+    "ratio": 1.117
+  },
+  {
+    "iso_date": "2026-04-21",
+    "date": "04/21/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7064.01,
+    "vix": 19.5,
+    "ratio": 1.102
+  },
+  {
+    "iso_date": "2026-04-22",
+    "date": "04/22/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7137.9,
+    "vix": 18.92,
+    "ratio": 1.114
+  },
+  {
+    "iso_date": "2026-04-23",
+    "date": "04/23/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7108.4,
+    "vix": 19.31,
+    "ratio": 1.115
+  },
+  {
+    "iso_date": "2026-04-24",
+    "date": "04/24/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7165.08,
+    "vix": 18.71,
+    "ratio": 1.107
+  },
+  {
+    "iso_date": "2026-04-27",
+    "date": "04/27/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7173.91,
+    "vix": 18.02,
+    "ratio": 1.147
+  },
+  {
+    "iso_date": "2026-04-28",
+    "date": "04/28/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7138.8,
+    "vix": 17.83,
+    "ratio": 1.154
+  },
+  {
+    "iso_date": "2026-04-29",
+    "date": "04/29/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7135.95,
+    "vix": 18.81,
+    "ratio": 1.132
+  },
+  {
+    "iso_date": "2026-04-30",
+    "date": "04/30/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7209.01,
+    "vix": 16.89,
+    "ratio": 1.154
+  },
+  {
+    "iso_date": "2026-05-01",
+    "date": "05/01/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7230.12,
+    "vix": 16.99,
+    "ratio": 1.145
+  },
+  {
+    "iso_date": "2026-05-04",
+    "date": "05/04/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7200.75,
+    "vix": 18.29,
+    "ratio": 1.143
+  },
+  {
+    "iso_date": "2026-05-05",
+    "date": "05/05/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7259.22,
+    "vix": 17.38,
+    "ratio": 1.148
+  },
+  {
+    "iso_date": "2026-05-06",
+    "date": "05/06/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7365.12,
+    "vix": 17.39,
+    "ratio": 1.161
+  },
+  {
+    "iso_date": "2026-05-07",
+    "date": "05/07/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7337.11,
+    "vix": 17.08,
+    "ratio": 1.169
+  },
+  {
+    "iso_date": "2026-05-08",
+    "date": "05/08/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7398.93,
+    "vix": 17.19,
+    "ratio": 1.166
+  },
+  {
+    "iso_date": "2026-05-11",
+    "date": "05/11/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7412.84,
+    "vix": 18.38,
+    "ratio": 1.162
+  },
+  {
+    "iso_date": "2026-05-12",
+    "date": "05/12/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7400.96,
+    "vix": 17.99,
+    "ratio": 1.182
+  },
+  {
+    "iso_date": "2026-05-13",
+    "date": "05/13/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7444.25,
+    "vix": 17.87,
+    "ratio": 1.171
+  },
+  {
+    "iso_date": "2026-05-14",
+    "date": "05/14/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7501.24,
+    "vix": 17.26,
+    "ratio": 1.193
+  },
+  {
+    "iso_date": "2026-05-15",
+    "date": "05/15/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7408.5,
+    "vix": 18.43,
+    "ratio": 1.183
+  },
+  {
+    "iso_date": "2026-05-18",
+    "date": "05/18/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7403.05,
+    "vix": 17.82,
+    "ratio": 1.208
+  },
+  {
+    "iso_date": "2026-05-19",
+    "date": "05/19/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7353.61,
+    "vix": 18.06,
+    "ratio": 1.195
+  },
+  {
+    "iso_date": "2026-05-20",
+    "date": "05/20/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7432.97,
+    "vix": 17.44,
+    "ratio": 1.215
+  },
+  {
+    "iso_date": "2026-05-21",
+    "date": "05/21/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7445.72,
+    "vix": 16.76,
+    "ratio": 1.237
+  },
+  {
+    "iso_date": "2026-05-22",
+    "date": "05/22/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7473.47,
+    "vix": 16.7,
+    "ratio": 1.237
+  },
+  {
+    "iso_date": "2026-05-26",
+    "date": "05/26/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7519.12,
+    "vix": 17.01,
+    "ratio": 1.263
+  },
+  {
+    "iso_date": "2026-05-27",
+    "date": "05/27/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7520.36,
+    "vix": 16.29,
+    "ratio": 1.28
+  },
+  {
+    "iso_date": "2026-05-28",
+    "date": "05/28/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7563.63,
+    "vix": 15.74,
+    "ratio": 1.298
+  },
+  {
+    "iso_date": "2026-05-29",
+    "date": "05/29/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7580.06,
+    "vix": 15.32,
+    "ratio": 1.319
+  },
+  {
+    "iso_date": "2026-06-01",
+    "date": "06/01/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7599.96,
+    "vix": 16.05,
+    "ratio": 1.3
+  },
+  {
+    "iso_date": "2026-06-02",
+    "date": "06/02/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7609.78,
+    "vix": 15.77,
+    "ratio": 1.314
+  },
+  {
+    "iso_date": "2026-06-03",
+    "date": "06/03/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7553.68,
+    "vix": 16.06,
+    "ratio": 1.315
+  },
+  {
+    "iso_date": "2026-06-04",
+    "date": "06/04/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7584.31,
+    "vix": 15.4,
+    "ratio": 1.352
+  },
+  {
+    "iso_date": "2026-06-05",
+    "date": "06/05/26",
+    "score": 5.5,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7383.74,
+    "vix": 21.51,
+    "ratio": 1.27
+  },
+  {
+    "iso_date": "2026-06-08",
+    "date": "06/08/26",
+    "score": 6.3,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7405.73,
+    "vix": 18.92,
+    "ratio": 1.284
+  },
+  {
+    "iso_date": "2026-06-09",
+    "date": "06/09/26",
+    "score": 6.3,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7386.65,
+    "vix": 19.87,
+    "ratio": 1.27
+  },
+  {
+    "iso_date": "2026-06-10",
+    "date": "06/10/26",
+    "score": 5.5,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7266.99,
+    "vix": 22.22,
+    "ratio": 1.218
+  },
+  {
+    "iso_date": "2026-06-11",
+    "date": "06/11/26",
+    "score": 6.3,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7394.3,
+    "vix": 19.44,
+    "ratio": 1.263
+  },
+  {
+    "iso_date": "2026-06-12",
+    "date": "06/12/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7431.46,
+    "vix": 17.68,
+    "ratio": 1.309
+  },
+  {
+    "iso_date": "2026-06-15",
+    "date": "06/15/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7554.29,
+    "vix": 16.2,
+    "ratio": 1.382
+  },
+  {
+    "iso_date": "2026-06-16",
+    "date": "06/16/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7511.35,
+    "vix": 16.41,
+    "ratio": 1.378
+  },
+  {
+    "iso_date": "2026-06-17",
+    "date": "06/17/26",
+    "score": 6.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7420.1,
+    "vix": 18.44,
+    "ratio": 1.337
+  },
+  {
+    "iso_date": "2026-06-18",
+    "date": "06/18/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7500.58,
+    "vix": 16.4,
+    "ratio": 1.367
+  },
+  {
+    "iso_date": "2026-06-22",
+    "date": "06/22/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7472.79,
+    "vix": 17.28,
+    "ratio": 1.364
+  },
+  {
+    "iso_date": "2026-06-23",
+    "date": "06/23/26",
+    "score": 6.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7365.46,
+    "vix": 19.49,
+    "ratio": 1.305
+  },
+  {
+    "iso_date": "2026-06-24",
+    "date": "06/24/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7358.22,
+    "vix": 18.63,
+    "ratio": 1.298
+  },
+  {
+    "iso_date": "2026-06-25",
+    "date": "06/25/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7357.49,
+    "vix": 18.89,
+    "ratio": 1.307
+  },
+  {
+    "iso_date": "2026-06-26",
+    "date": "06/26/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7354.02,
+    "vix": 18.41,
+    "ratio": 1.296
+  },
+  {
+    "iso_date": "2026-06-29",
+    "date": "06/29/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7440.43,
+    "vix": 17.65,
+    "ratio": 1.34
+  },
+  {
+    "iso_date": "2026-06-30",
+    "date": "06/30/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7499.36,
+    "vix": 16.45,
+    "ratio": 1.348
+  },
+  {
+    "iso_date": "2026-07-01",
+    "date": "07/01/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7483.23,
+    "vix": 16.59,
+    "ratio": 1.336
+  },
+  {
+    "iso_date": "2026-07-02",
+    "date": "07/02/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7483.24,
+    "vix": 16.15,
+    "ratio": 1.349
+  },
+  {
+    "iso_date": "2026-07-06",
+    "date": "07/06/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7537.43,
+    "vix": 15.57,
+    "ratio": 1.381
+  },
+  {
+    "iso_date": "2026-07-07",
+    "date": "07/07/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7503.85,
+    "vix": 16.13,
+    "ratio": 1.373
+  },
+  {
+    "iso_date": "2026-07-08",
+    "date": "07/08/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7482.71,
+    "vix": 16.9,
+    "ratio": 1.349
+  },
+  {
+    "iso_date": "2026-07-09",
+    "date": "07/09/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7543.64,
+    "vix": 15.84,
+    "ratio": 1.374
+  },
+  {
+    "iso_date": "2026-07-10",
+    "date": "07/10/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7575.39,
+    "vix": 15.03,
+    "ratio": 1.407
+  },
+  {
+    "iso_date": "2026-07-13",
+    "date": "07/13/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7515.34,
+    "vix": 17.16,
+    "ratio": 1.368
+  },
+  {
+    "iso_date": "2026-07-14",
+    "date": "07/14/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7543.59,
+    "vix": 16.5,
+    "ratio": 1.386
+  },
+  {
+    "iso_date": "2026-07-15",
+    "date": "07/15/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7572.4,
+    "vix": 15.67,
+    "ratio": 1.419
+  },
+  {
+    "iso_date": "2026-07-16",
+    "date": "07/16/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7533.77,
+    "vix": 16.73,
+    "ratio": 1.397
+  },
+  {
+    "iso_date": "2026-07-17",
+    "date": "07/17/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7457.69,
+    "vix": 18.77,
+    "ratio": 1.342
+  },
+  {
+    "iso_date": "2026-07-20",
+    "date": "07/20/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7443.28,
+    "vix": 18.65,
+    "ratio": 1.36
+  },
+  {
+    "iso_date": "2026-07-21",
+    "date": "07/21/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7509.2,
+    "vix": 17.05,
+    "ratio": 1.393
+  },
+  {
+    "iso_date": "2026-07-22",
+    "date": "07/22/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7498.96,
+    "vix": 16.64,
+    "ratio": 1.398
+  },
+  {
+    "iso_date": "2026-07-23",
+    "date": "07/23/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7408.3,
+    "vix": 18.7,
+    "ratio": 1.344
+  },
+  {
+    "iso_date": "2026-07-24",
+    "date": "07/24/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7411.98,
+    "vix": 18.58,
+    "ratio": 1.364
+  },
+  {
+    "iso_date": "2026-07-27",
+    "date": "07/27/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7413.18,
+    "vix": 18.67,
+    "ratio": 1.358
+  },
+  {
+    "iso_date": "2026-07-28",
+    "date": "07/28/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7428.78,
+    "vix": 18.21,
+    "ratio": 1.367
+  },
+  {
+    "iso_date": "2026-07-29",
+    "date": "07/29/26",
+    "score": 4.1,
+    "regime_name": "Red Regime Confirmed",
+    "point_color": "#ff4d4f",
+    "spx": 7316.15,
+    "vix": 20.66,
+    "ratio": 1.305
+  },
+  {
+    "iso_date": "2026-07-30",
+    "date": "07/30/26",
+    "score": 8.7,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7437.63,
+    "vix": 17.09,
+    "ratio": 1.383
+  },
+  {
+    "iso_date": "2026-07-31",
+    "date": "07/31/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7489.72,
+    "vix": 15.99,
+    "ratio": 1.411
+  },
+  {
+    "iso_date": "2026-08-03",
+    "date": "08/03/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7600.5,
+    "vix": 15.86,
+    "ratio": 1.414
+  },
+  {
+    "iso_date": "2026-08-04",
+    "date": "08/04/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7736.52,
+    "vix": 16.5,
+    "ratio": 1.41
+  },
+  {
+    "iso_date": "2026-08-05",
+    "date": "08/05/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7723.55,
+    "vix": 15.81,
+    "ratio": 1.437
+  },
+  {
+    "iso_date": "2026-08-06",
+    "date": "08/06/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7709.96,
+    "vix": 15.15,
+    "ratio": 1.451
+  },
+  {
+    "iso_date": "2026-08-07",
+    "date": "08/07/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7757.64,
+    "vix": 14.9,
+    "ratio": 1.467
+  },
+  {
+    "iso_date": "2026-08-10",
+    "date": "08/10/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7753.11,
+    "vix": 15.46,
+    "ratio": 1.461
+  },
+  {
+    "iso_date": "2026-08-11",
+    "date": "08/11/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7728.2,
+    "vix": 15.28,
+    "ratio": 1.476
+  },
+  {
+    "iso_date": "2026-08-12",
+    "date": "08/12/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7748.5,
+    "vix": 14.55,
+    "ratio": 1.509
+  },
+  {
+    "iso_date": "2026-08-13",
+    "date": "08/13/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7798.99,
+    "vix": 14.63,
+    "ratio": 1.508
+  },
+  {
+    "iso_date": "2026-08-14",
+    "date": "08/14/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7785.76,
+    "vix": 14.25,
+    "ratio": 1.524
+  },
+  {
+    "iso_date": "2026-08-17",
+    "date": "08/17/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7745.06,
+    "vix": 15.19,
+    "ratio": 1.525
+  },
+  {
+    "iso_date": "2026-08-18",
+    "date": "08/18/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7691.76,
+    "vix": 15.84,
+    "ratio": 1.516
+  },
+  {
+    "iso_date": "2026-08-19",
+    "date": "08/19/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7707.98,
+    "vix": 14.89,
+    "ratio": 1.55
+  },
+  {
+    "iso_date": "2026-08-20",
+    "date": "08/20/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7641.16,
+    "vix": 16.01,
+    "ratio": 1.535
+  },
+  {
+    "iso_date": "2026-08-21",
+    "date": "08/21/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7674.37,
+    "vix": 15.13,
+    "ratio": 1.54
+  },
+  {
+    "iso_date": "2026-08-24",
+    "date": "08/24/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7652.86,
+    "vix": 15.85,
+    "ratio": 1.53
+  },
+  {
+    "iso_date": "2026-08-25",
+    "date": "08/25/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7677.28,
+    "vix": 15.45,
+    "ratio": 1.544
+  },
+  {
+    "iso_date": "2026-08-26",
+    "date": "08/26/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7675.7,
+    "vix": 15.21,
+    "ratio": 1.549
+  },
+  {
+    "iso_date": "2026-08-27",
+    "date": "08/27/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7730.99,
+    "vix": 14.51,
+    "ratio": 1.572
+  },
+  {
+    "iso_date": "2026-08-28",
+    "date": "08/28/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7711.76,
+    "vix": 14.43,
+    "ratio": 1.547
+  },
+  {
+    "iso_date": "2026-08-31",
+    "date": "08/31/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7686.14,
+    "vix": 14.92,
+    "ratio": 1.551
+  },
+  {
+    "iso_date": "2026-09-01",
+    "date": "09/01/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7631.47,
+    "vix": 16.34,
+    "ratio": 1.517
+  },
+  {
+    "iso_date": "2026-09-02",
+    "date": "09/02/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7666.6,
+    "vix": 15.2,
+    "ratio": 1.554
+  },
+  {
+    "iso_date": "2026-09-03",
+    "date": "09/03/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7747.71,
+    "vix": 14.32,
+    "ratio": 1.569
+  },
+  {
+    "iso_date": "2026-09-04",
+    "date": "09/04/26",
+    "score": 10.0,
+    "regime_name": "Green Regime Active",
+    "point_color": "#3fb950",
+    "spx": 7718.6,
+    "vix": 14.53,
+    "ratio": 1.553
+  },
+  {
+    "iso_date": "2026-09-08",
+    "date": "09/08/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7673.52,
+    "vix": 15.72,
+    "ratio": 1.547
+  },
+  {
+    "iso_date": "2026-09-09",
+    "date": "09/09/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7636.36,
+    "vix": 16.46,
+    "ratio": 1.524
+  },
+  {
+    "iso_date": "2026-09-10",
+    "date": "09/10/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7591.7,
+    "vix": 17.84,
+    "ratio": 1.479
+  },
+  {
+    "iso_date": "2026-09-11",
+    "date": "09/11/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7656.98,
+    "vix": 15.84,
+    "ratio": 1.542
+  },
+  {
+    "iso_date": "2026-09-14",
+    "date": "09/14/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7619.98,
+    "vix": 17.1,
+    "ratio": 1.517
+  },
+  {
+    "iso_date": "2026-09-15",
+    "date": "09/15/26",
+    "score": 6.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7585.73,
+    "vix": 17.2,
+    "ratio": 1.508
+  },
+  {
+    "iso_date": "2026-09-16",
+    "date": "09/16/26",
+    "score": 7.9,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7551.81,
+    "vix": 17.71,
+    "ratio": 1.502
+  },
+  {
+    "iso_date": "2026-09-17",
+    "date": "09/17/26",
+    "score": 8.7,
+    "regime_name": "Orange Transitional Regime",
+    "point_color": "#ffa940",
+    "spx": 7637.76,
+    "vix": 15.44,
+    "ratio": 1.545
+  },
+  {
     "iso_date": "2026-09-18",
     "date": "09/18/26",
     "score": 10.0,
